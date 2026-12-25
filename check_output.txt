@@ -1,0 +1,5 @@
+Transfer tests: 48 signed lag matrices, 8 enumerated blocks, both parities.
+Tree tests: 2500 lifted edges, 1500 negative steps, 24 cell chains.
+Filter tests: 5 polynomial telescopes, 35 edge values, 33 Fourier moments.
+SU(3) contractions: D^2=20/3, even=4/9, odd=10/81, windows 1/28 and 1/42.
+All finite checks passed. Infinite-volume and asymptotic steps require proof review.
